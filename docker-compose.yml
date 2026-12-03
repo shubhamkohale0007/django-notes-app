@@ -12,7 +12,7 @@ services:
       - django_app
     networks:
       - notes-app-nw
-
+#image updated
   django_app:
     image: shubham9561349630/django-notes-app
     container_name: "django_cont"
