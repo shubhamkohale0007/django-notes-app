@@ -10,7 +10,7 @@
 
 # testing
 /coverage
-data/mysql/db
+data/mysql/db/
 
 # production
 /build
